@@ -1,5 +1,5 @@
 # POLARIS
-
+https://github.com/user-attachments/assets/104037cb-1dc6-40d1-b461-dc32756a6a83
 **Antarctic sea-ice, iceberg and navigation decision support.**
 Smart India Hackathon 2026, Problem Statement 59 (MoES / NCPOR). Working prototype.
 
